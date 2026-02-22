@@ -1,5 +1,7 @@
 # 📦 Telemart Management System
 
-The **Telemart Management System** is a software application developed to streamline and automate the daily operations of a retail store. This system helps manage products, inventory, sales, and customer records efficiently, reducing manual work and minimizing errors. It provides features such as product management, stock tracking, billing, and report generation, enabling better decision-making and improved business performance. 
+Telemart Online Shopping Portal is a C++ console-based retail management system built using Object-Oriented Programming principles. It features admin product management, customer registration/login with input validation, category-based shopping, cart functionality, checkout system, and file handling for persistent data storage.
 
-The project demonstrates key programming concepts like database management, user authentication, and structured application design, making it an excellent learning tool for students interested in real-world management systems.
+The project demonstrates strong implementation of OOP concepts such as inheritance, polymorphism, encapsulation, and templates while ensuring data persistence through text files.
+
+It provides a complete simulation of an online shopping experience with separate admin and customer roles, secure authentication, and structured product categorization.
